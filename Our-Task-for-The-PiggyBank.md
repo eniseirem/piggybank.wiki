@@ -4,3 +4,19 @@
 > Our results of testing showed that we managed to design and implemented a system which is useful for users, efficient, fast and meet the criterion both on the interface and database layers. As much as we wanted to have real data coming from the hardware of the system, due to some failures that aren’t caused because of our team, this part of the system failed. But we worked with program that imitates the data as if it is the real data coming from the hardware and with that we proved that our module can work perfectly with the system if the other parts of the system was working as intended.   
 >  
 > This wiki will give further details about the software module and its functionalities.
+
+
+<p align="center"><b>Arjin Zilan DEMİREL<a href="https://github.com/zilandemirell"> @zilandemirell</a>
+    <br>Enise İrem ÇOLAK <a href="https://github.com/eniseirem"> @eniseirem </a>
+<br>
+    <a href="https://bau.edu.tr/">Bahcesehir University</a>
+<br>
+Faculty of Engineering and Natural Sciences
+Department of Software Engineering 
+<br>
+Advisor: Asst. Prof. Tamer Uçar
+<br>
+May, 2019
+<br>
+    </b>
+</p>
