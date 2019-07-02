@@ -1,0 +1,9 @@
+
+
+There are several types of similar projects as smart moneybox. But they are neither not connected a website or do not includes visual processing. Simply they track the money balance or it is just acting as a counter. [1][2]Our achieve is while doing the count also provides the transaction records.
+We used PHP, HTML, CSS, Javascript for the application part. We choose the HTML CSS for user interface design, PHP handles the communication and dynamic part is handled by Javascript. To be more specific; Bootstrap3 used in HTML, Laravel in PHP, JQuery, Ajax in Javascript to make it more efficient. Database in SQL language which is used in MySql.
+
+
+--------------------------------------------------------------------------------------------------------------------------
+
+The smart piggy bank project is basically a piggy bank that enables users to see their money transactions online. The part of our team is to build a web application that provides a couple of services about the piggy bank to the users on that matter. There is two user type, child and parent, and they have a different type of permissions and functions on the web site. The parent users can view all of the users’ summary of transactions and the child users can only view theirs. Each thrown coin will be recorded with a picture and date to provide two important features to the users. There will be a filtering mechanism when viewing the transactions for both of the users and it will be based on the date. Because of the security issues, each coin, and declined items will have recorded photographic evidence. By this way, the users will see the successful and unsuccessful transactions’ evidence. Every information about the unsuccessful transactions (like date, photograph, reasons) also will be able to view under a feature of the website called failed transactions. 
